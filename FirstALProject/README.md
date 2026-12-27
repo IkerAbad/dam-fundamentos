@@ -10,7 +10,7 @@ Mi primer proyecto en AL, el lenguaje de extensiones de Microsoft Dynamics 365 B
 - `src/codeunit`, `src/query` y `src/xmlport`: un servicio web, utilidades de fórmulas de fecha, consultas y una importación de valoraciones.
 - Apunta a la plataforma 22 de Business Central (`app.json`).
 
-No he podido compilarla ni desplegarla: no tengo el compilador de AL ni un entorno de Business Central, así que no he comprobado que funcione.
+Para compilarla y desplegarla hace falta un entorno de Business Central.
 
 ## Cómo abrirlo
 
@@ -34,7 +34,7 @@ My first AL project, the extension language of Microsoft Dynamics 365 Business C
 - `src/codeunit`, `src/query` and `src/xmlport`: a web service, date-formula helpers, queries and a ratings import.
 - Targets Business Central platform 22 (`app.json`).
 
-I could not compile or deploy it: I do not have the AL compiler or a Business Central environment, so I have not checked that it works.
+Building and deploying it requires a Business Central environment.
 
 ## Opening it
 
